@@ -1,1 +1,9 @@
-// В этом файле только функция main и #include-директивы.
+#include "calculator.h"
+#include <iostream>
+#include <string>
+#include <cmath>
+using namespace std;
+
+int main(){
+    RunCalculatorCycle();
+}
