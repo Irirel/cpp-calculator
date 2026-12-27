@@ -12,16 +12,14 @@ bool ReadNumber(Number& result){
         cerr << "Error: Numeric operand expected" << endl;
         return false;
     }
-    else {
         return true;
-    }
 }
 
 bool RunCalculatorCycle(){
-    Number initial_count;
-    Number operand;
+    Number initial_count = 0;
+    Number operand = 0;
     Number sum_accum = 0;
-    Number memory;
+    Number memory = 0;
     bool has_memory = false;
 
     ReadNumber(initial_count);
